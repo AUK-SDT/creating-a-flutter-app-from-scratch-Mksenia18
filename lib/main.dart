@@ -28,7 +28,7 @@ class InstaProfilePage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Kseniia Maranda'),
-        backgroundColor: Colors.pink,
+        backgroundColor: Colors.pinkAccent,
         centerTitle: true,
         actions: const [
           Icon(Icons.add_box_outlined),
